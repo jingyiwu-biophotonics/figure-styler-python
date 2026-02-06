@@ -27,6 +27,7 @@ notebooks/
   demo_gallery.ipynb          — gallery of test figures (mirrors MATLAB demo)
   demo_workflow.ipynb          — common workflow patterns
 pyproject.toml                — pip-installable package config
+requirements.txt              — dependency list (alternative install)
 ```
 
 ---
@@ -37,6 +38,12 @@ pyproject.toml                — pip-installable package config
 
 ```bash
 pip install -e .          # editable install from repo root
+```
+
+Or install dependencies only (without the package):
+
+```bash
+pip install -r requirements.txt
 ```
 
 ### Use

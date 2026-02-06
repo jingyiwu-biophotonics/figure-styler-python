@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.ipynb_checkpoints/
+.DS_Store
+*.png
+*.jpg
+*.tif
+*.pdf
+*.eps
+*.svg
+.DS_Store

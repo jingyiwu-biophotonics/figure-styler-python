@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "figure-styler"
+version = "0.1.0"
+description = "Consistent matplotlib figure typography via JSON profiles."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [
+    { name = "Jingyi Wu", email = "jingyiwu@andrew.cmu.edu" },
+]
+dependencies = [
+    "matplotlib>=3.3",
+    "numpy",
+]
+
+[project.optional-dependencies]
+dev = ["jupyter", "notebook"]
+
+[tool.setuptools.packages.find]
+include = ["figure_styler*"]
+
+[tool.setuptools.package-data]
+figure_styler = ["profiles/*.json"]
